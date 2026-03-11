@@ -17,7 +17,7 @@ Schema::create('conferences_players', function (Blueprint $table) {
           ->constrained('conference')
           ->cascadeOnDelete();
     $table->foreignId('player_id')
-          ->constrained('player')
+          ->constrained('players')
           ->cascadeOnDelete();
 });
     }
