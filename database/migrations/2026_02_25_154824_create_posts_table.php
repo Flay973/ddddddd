@@ -15,8 +15,8 @@ Schema::create('posts', function (Blueprint $table) {
     $table->id();
     $table->string('titre')->nullable();
     $table->dateTime('date')->nullable();
-    $table->foreignId('id_user')
-          ->constrained('user')
+    $table->foreignId('user_id')
+          ->constrained()
           ->cascadeOnDelete();
     $table->text('content')->nullable();
     $table->timestamps();

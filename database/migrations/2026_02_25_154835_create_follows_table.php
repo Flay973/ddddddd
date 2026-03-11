@@ -14,10 +14,10 @@ return new class extends Migration
 Schema::create('follows', function (Blueprint $table) {
     $table->id();
     $table->foreignId('user_id')
-          ->constrained('user')
+          ->constrained()
           ->cascadeOnDelete();
     $table->foreignId('team_id')
-          ->constrained('team')
+          ->constrained()
           ->cascadeOnDelete();
 });
     }

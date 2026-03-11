@@ -16,15 +16,15 @@ Schema::create('conferences', function (Blueprint $table) {
     $table->string('title')->nullable();
     $table->dateTime('start_date')->nullable();
     $table->dateTime('end_date')->nullable();
-    $table->foreignId('id_team')
+    $table->foreignId('team_id')
           ->nullable()
-          ->constrained('team')
+          ->constrained()
           ->nullOnDelete();
-    $table->foreignId('id_player')
+    $table->foreignId('player_id')
           ->nullable()
-          ->constrained('player')
+          ->constrained()
           ->nullOnDelete();
-    $table->unsignedBigInteger('id_coach')->nullable();
+    $table->unsignedBigInteger('coach_id')->nullable();
     $table->timestamps();
 });
     }

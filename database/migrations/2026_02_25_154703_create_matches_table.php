@@ -14,14 +14,14 @@ return new class extends Migration
         
 Schema::create('matches', function (Blueprint $table) {
     $table->id();
-    $table->foreignId('id_tournament')
-          ->constrained('tournament')
+    $table->foreignId('tournament_id')
+          ->constrained()
           ->cascadeOnDelete();
     $table->foreignId('id_team_a')
-          ->constrained('team')
+          ->constrained('teams')
           ->cascadeOnDelete();
     $table->foreignId('id_team_b')
-          ->constrained('team')
+          ->constrained('teams')
           ->cascadeOnDelete();
     $table->timestamp('uploaded_at')->nullable();
     $table->timestamps();

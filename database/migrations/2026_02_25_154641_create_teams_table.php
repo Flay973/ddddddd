@@ -15,7 +15,7 @@ return new class extends Migration
     $table->id();
     $table->string('name');
     $table->string('country')->nullable();
-    $table->unsignedBigInteger('id_coach')->nullable();
+    $table->unsignedBigInteger('coach_id')->nullable();
     $table->timestamps();
 });
     }

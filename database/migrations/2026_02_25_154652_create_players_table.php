@@ -15,9 +15,9 @@ return new class extends Migration
 Schema::create('players', function (Blueprint $table) {
     $table->id();
     $table->string('name');
-    $table->foreignId('id_team')
+    $table->foreignId('team_id')
           ->nullable()
-          ->constrained('team')
+          ->constrained('teams')
           ->nullOnDelete();
     $table->string('nationality')->nullable();
     $table->string('position')->nullable();
