@@ -1,38 +1,75 @@
 <?php
 
+
+
 use Illuminate\Database\Migrations\Migration;
+
 use Illuminate\Database\Schema\Blueprint;
+
 use Illuminate\Support\Facades\Schema;
 
+
+
 return new class extends Migration
+
 {
-    /**
-     * Run the migrations.
-     */
-    public function up(): void
-    {
-        
-Schema::create('matches', function (Blueprint $table) {
-    $table->id();
-    $table->foreignId('id_tournament')
-          ->constrained('tournament')
-          ->cascadeOnDelete();
-    $table->foreignId('id_team_a')
-          ->constrained('team')
-          ->cascadeOnDelete();
-    $table->foreignId('id_team_b')
-          ->constrained('team')
-          ->cascadeOnDelete();
-    $table->timestamp('uploaded_at')->nullable();
-    $table->timestamps();
-});
-    }
 
     /**
-     * Reverse the migrations.
+
+     * Run the migrations.
+
      */
-    public function down(): void
+
+    public function up(): void
+
     {
-        Schema::dropIfExists('matches');
+
+        
+
+Schema::create('matches', function (Blueprint $table) {
+
+    $table->id();
+
+    $table->foreignId('tournament_id')
+
+          ->constrained()
+
+          ->cascadeOnDelete();
+
+    $table->foreignId('id_team_a')
+
+          ->constrained('teams')
+
+          ->cascadeOnDelete();
+
+    $table->foreignId('id_team_b')
+
+          ->constrained('teams')
+
+          ->cascadeOnDelete();
+
+    $table->timestamp('uploaded_at')->nullable();
+
+    $table->timestamps();
+
+});
+
     }
+
+
+
+    /**
+
+     * Reverse the migrations.
+
+     */
+
+    public function down(): void
+
+    {
+
+        Schema::dropIfExists('matches');
+
+    }
+
 };

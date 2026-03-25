@@ -1,32 +1,63 @@
 <?php
 
+
+
 use Illuminate\Database\Migrations\Migration;
+
 use Illuminate\Database\Schema\Blueprint;
+
 use Illuminate\Support\Facades\Schema;
 
+
+
 return new class extends Migration
+
 {
-    /**
-     * Run the migrations.
-     */
-    public function up(): void
-    {
-Schema::create('conferences_players', function (Blueprint $table) {
-    $table->id();
-    $table->foreignId('conference_id')
-          ->constrained('conference')
-          ->cascadeOnDelete();
-    $table->foreignId('player_id')
-          ->constrained('players')
-          ->cascadeOnDelete();
-});
-    }
 
     /**
-     * Reverse the migrations.
+
+     * Run the migrations.
+
      */
-    public function down(): void
+
+    public function up(): void
+
     {
-        Schema::dropIfExists('conferences_players');
+
+Schema::create('conferences_players', function (Blueprint $table) {
+
+    $table->id();
+
+    $table->foreignId('conference_id')
+
+          ->constrained()
+
+          ->cascadeOnDelete();
+
+    $table->foreignId('player_id')
+
+          ->constrained()
+
+          ->cascadeOnDelete();
+
+});
+
     }
+
+
+
+    /**
+
+     * Reverse the migrations.
+
+     */
+
+    public function down(): void
+
+    {
+
+        Schema::dropIfExists('conferences_players');
+
+    }
+
 };

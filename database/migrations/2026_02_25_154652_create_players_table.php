@@ -1,38 +1,75 @@
 <?php
 
+
+
 use Illuminate\Database\Migrations\Migration;
+
 use Illuminate\Database\Schema\Blueprint;
+
 use Illuminate\Support\Facades\Schema;
 
+
+
 return new class extends Migration
+
 {
-    /**
-     * Run the migrations.
-     */
-    public function up(): void
-    {
-        
-Schema::create('players', function (Blueprint $table) {
-    $table->id();
-    $table->string('name');
-    $table->foreignId('id_team')
-          ->nullable()
-          ->constrained('team')
-          ->nullOnDelete();
-    $table->string('nationality')->nullable();
-    $table->string('position')->nullable();
-    $table->integer('number')->nullable();
-    $table->integer('height')->nullable();
-    $table->integer('weight')->nullable();
-    $table->timestamps();
-});
-    }
 
     /**
-     * Reverse the migrations.
+
+     * Run the migrations.
+
      */
-    public function down(): void
+
+    public function up(): void
+
     {
-        Schema::dropIfExists('players');
+
+        
+
+Schema::create('players', function (Blueprint $table) {
+
+    $table->id();
+
+    $table->string('name');
+
+    $table->foreignId('team_id')
+
+          ->nullable()
+
+          ->constrained('teams')
+
+          ->nullOnDelete();
+
+    $table->string('nationality')->nullable();
+
+    $table->string('position')->nullable();
+
+    $table->integer('number')->nullable();
+
+    $table->integer('height')->nullable();
+
+    $table->integer('weight')->nullable();
+
+    $table->timestamps();
+
+});
+
     }
+
+
+
+    /**
+
+     * Reverse the migrations.
+
+     */
+
+    public function down(): void
+
+    {
+
+        Schema::dropIfExists('players');
+
+    }
+
 };

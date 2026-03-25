@@ -9,3 +9,39 @@ Route::get('/', function () {
 Route::get('/matches', function () {
     return view('matches');
 });
+Route::get('/matches', function () {
+    return view('matches');
+});
+Route::get('/matches', function () {
+    return view('matches');
+});
+Route::get('/matches', function () {
+    return view('matches');
+});
+Route::get('/matches', function () {
+    return view('matches');
+});
+Route::get('/matches', function () {
+    return view('matches');
+});
+Route::get('/matches', function () {
+    return view('matches');
+});
+Route::get('/matches', function () {
+    return view('matches');
+});
+Route::get('/matches', function () {
+    return view('matches');
+});
+Route::get('/matches', function () {
+    return view('matches');
+});
+Route::get('/matches', function () {
+    return view('matches');
+});
+Route::get('/matches', function () {
+    return view('matches');
+});
+Route::get('/matches', function () {
+    return view('matches');
+});
