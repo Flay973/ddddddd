@@ -40,9 +40,15 @@ Let's go to show you the functionality
 - **[Redberry](https://redberry.international/laravel-development)**
 - **[Active Logic](https://activelogic.com)**
 
-## Contributing
+##  Demo accounts (password : `password`)
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+| Email | Role |
+|---|---|
+| `admin@reve-de-foot.test` | **Admin** (access to the dashboard `/admin`) |
+| `alice@reve-de-foot.test` | Member |
+| `bob@reve-de-foot.test` | Member |
+| `charlie@reve-de-foot.test` | Member |
+
 
 ## Code of Conduct
 
