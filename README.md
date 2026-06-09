@@ -8,27 +8,26 @@
 
 ## About REVE DE FOOT
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+What is Reve de Foot ? Reve de Foot is a social media who help people follow the League of Champions and players they love in this competitions. It's a luxury sports social network for UEFA Champions League fans, built with Laravel 12 and Tailwind CSS.
+Let's go to show you the functionality
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## Use Cases (Lesson Plan)
+- Post or edit a message with an optional title and content
+- Search for teams by name, country, or code (full-text search)
+- Follow players and teams (flexible system)
+- Customized feed (only people you follow)
+  
+## Features 
+- Authentication — Laravel Breeze (login, registration, password reset, email verification)
+- Full-text search — Laravel Scout (database driver)
+- Daily CSV reporting — Job queue + task scheduling + file storage
+- Admin panel — Dashboard, stats, moderation, user/post deletion
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
-
-## Learning Laravel
-
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
-
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
-
-## Laravel Sponsors
-
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+## Features bonus
+- Sport & Luxury Design
+- Clickable logo → return to home page from any page
+- ESPN API (100% free, no API key, no quotas) to sync all 36 UCL clubs, their full rosters (~1,200 players), and the season’s 180+ matches ( We add the 2024-2025 season and the 2025-2026 season)
+- Automatic alerts on suspicious posts (3 reports → automatically flagged) 
 
 ### Premium Partners
 
